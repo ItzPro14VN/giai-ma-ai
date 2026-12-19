@@ -1611,6 +1611,17 @@ body:has(dialog[open]) {
   color: var(--muted);
   font-size: 0.8rem;
 }
+.footer-repo {
+  display: inline-block;
+  margin-top: 12px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--cyan);
+  transition: color 0.25s;
+}
+.footer-repo:hover {
+  color: #fff;
+}
 .footer-bottom a {
   color: var(--muted);
 }
