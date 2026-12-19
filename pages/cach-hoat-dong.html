@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI hoạt động thế nào — Giải Mã AI</title>
+  <meta name="description" content="Giải Mã AI giải thích trí tuệ nhân tạo bằng ngôn ngữ đời thường: AI là gì, lịch sử, cách hoạt động và ứng dụng.">
+  <link rel="icon" href="../media/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&family=Be+Vietnam+Pro:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+<div class="progress"></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-btn">Menu</label>
+
+    <nav class="nav" aria-label="Điều hướng chính">
+      <ul>
+        <li>
+          <a href="../pages/ai-la-gi.html">
+            <span class="roll"><span>AI là gì</span><span aria-hidden="true">AI là gì</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="../pages/lich-su.html">
+            <span class="roll"><span>Lịch sử và khái niệm</span><span aria-hidden="true">Lịch sử và khái niệm</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="../pages/cach-hoat-dong.html" class="active" aria-current="page">
+            <span class="roll"><span>Cách hoạt động</span><span aria-hidden="true">Cách hoạt động</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="../pages/ung-dung.html">
+            <span class="roll"><span>Ứng dụng</span><span aria-hidden="true">Ứng dụng</span></span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <a class="logo" href="../index.html">
+      <span class="logo-mark"><img src="../media/logo.svg" alt="Logo Giải Mã AI"></span>
+      <span class="logo-text">Giải Mã AI</span>
+    </a>
+
+    <div class="header-cta">
+      <a class="btn btn-primary" href="../pages/gop-y.html">Góp ý <span class="arrow">→</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-banner">
+    <div class="hero-bg">
+      <img class="hero-photo" src="https://images.unsplash.com/photo-1674027444485-cec3da58eef4?auto=format&fit=crop&w=2000&h=1200&q=80" alt="Mạng lưới điểm và đường nối hình bộ não">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+      <canvas class="bg-canvas" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="wrap banner-inner">
+      <span class="label stage-tag">Chặng 03 / 04</span>
+      <h1>AI hoạt động thế nào?</h1>
+      <p>Đi theo một bức ảnh con mèo, từ lúc nó trở thành dữ liệu đến lúc AI trả lời “đây là mèo”.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">Quy trình</p>
+        <h2>Bốn bước để AI học</h2>
+      </div>
+      <ol class="process">
+        <li class="reveal">
+          <span class="p-node"><b>01</b></span>
+          <span class="p-tag">Dữ liệu</span>
+          <h3>Thu thập dữ liệu</h3>
+          <p>Hàng triệu tấm ảnh có gắn nhãn “mèo” hoặc “chó”.</p>
+        </li>
+        <li class="reveal">
+          <span class="p-node"><b>02</b></span>
+          <span class="p-tag">Học</span>
+          <h3>Huấn luyện</h3>
+          <p>Mô hình đoán, so với đáp án đúng, rồi chỉnh các “núm vặn” một chút. Lặp lại hàng triệu lần.</p>
+        </li>
+        <li class="reveal">
+          <span class="p-node"><b>03</b></span>
+          <span class="p-tag">Đo</span>
+          <h3>Kiểm tra</h3>
+          <p>Cho mô hình xem ảnh chưa từng thấy để đo độ chính xác.</p>
+        </li>
+        <li class="reveal">
+          <span class="p-node"><b>04</b></span>
+          <span class="p-tag">Dùng</span>
+          <h3>Sử dụng</h3>
+          <p>Bạn đưa ảnh mới, mô hình trả lời “92% là mèo”.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="content reveal">
+        <p class="label">Mạng nơ-ron</p>
+        <h2>Một dây chuyền nhiều tổ</h2>
+        <p>Tổ đầu nhìn nét thẳng, nét cong. Tổ sau ghép thành tai, mắt, râu. Tổ cuối kết luận “đây là mèo”.</p>
+        <p>Mỗi tổ là một <strong>lớp</strong>, mỗi công nhân là một <strong>nơ-ron</strong>. Mạng càng nhiều lớp thì càng “sâu”, từ đó có tên Deep Learning.</p>
+      </div>
+      <div class="glass reveal">
+        <svg class="neural" viewBox="0 0 600 300" role="img" aria-label="Sơ đồ mạng nơ-ron 4 lớp">
+          <line x1="60" y1="60" x2="220" y2="40"/>
+          <line x1="60" y1="60" x2="220" y2="100"/>
+          <line x1="60" y1="60" x2="220" y2="160"/>
+          <line x1="60" y1="60" x2="220" y2="240"/>
+          <line x1="60" y1="140" x2="220" y2="40"/>
+          <line x1="60" y1="140" x2="220" y2="100"/>
+          <line x1="60" y1="140" x2="220" y2="160"/>
+          <line x1="60" y1="140" x2="220" y2="240"/>
+          <line x1="60" y1="220" x2="220" y2="40"/>
+          <line x1="60" y1="220" x2="220" y2="100"/>
+          <line x1="60" y1="220" x2="220" y2="160"/>
+          <line x1="60" y1="220" x2="220" y2="240"/>
+          <line x1="220" y1="40" x2="380" y2="70"/>
+          <line x1="220" y1="40" x2="380" y2="150"/>
+          <line x1="220" y1="40" x2="380" y2="230"/>
+          <line x1="220" y1="100" x2="380" y2="70"/>
+          <line x1="220" y1="100" x2="380" y2="150"/>
+          <line x1="220" y1="100" x2="380" y2="230"/>
+          <line x1="220" y1="160" x2="380" y2="70"/>
+          <line x1="220" y1="160" x2="380" y2="150"/>
+          <line x1="220" y1="160" x2="380" y2="230"/>
+          <line x1="220" y1="240" x2="380" y2="70"/>
+          <line x1="220" y1="240" x2="380" y2="150"/>
+          <line x1="220" y1="240" x2="380" y2="230"/>
+          <line x1="380" y1="70" x2="540" y2="150"/>
+          <line x1="380" y1="150" x2="540" y2="150"/>
+          <line x1="380" y1="230" x2="540" y2="150"/>
+          <circle cx="60" cy="60" r="12"/>
+          <circle class="pulse" cx="60" cy="60" r="5" style="animation-delay:0.0s"/>
+          <circle cx="60" cy="140" r="12"/>
+          <circle class="pulse" cx="60" cy="140" r="5" style="animation-delay:0.1s"/>
+          <circle cx="60" cy="220" r="12"/>
+          <circle class="pulse" cx="60" cy="220" r="5" style="animation-delay:0.2s"/>
+          <circle cx="220" cy="40" r="12"/>
+          <circle class="pulse" cx="220" cy="40" r="5" style="animation-delay:0.4s"/>
+          <circle cx="220" cy="100" r="12"/>
+          <circle class="pulse" cx="220" cy="100" r="5" style="animation-delay:0.5s"/>
+          <circle cx="220" cy="160" r="12"/>
+          <circle class="pulse" cx="220" cy="160" r="5" style="animation-delay:0.6s"/>
+          <circle cx="220" cy="240" r="12"/>
+          <circle class="pulse" cx="220" cy="240" r="5" style="animation-delay:0.7s"/>
+          <circle cx="380" cy="70" r="12"/>
+          <circle class="pulse" cx="380" cy="70" r="5" style="animation-delay:0.8s"/>
+          <circle cx="380" cy="150" r="12"/>
+          <circle class="pulse" cx="380" cy="150" r="5" style="animation-delay:0.9s"/>
+          <circle cx="380" cy="230" r="12"/>
+          <circle class="pulse" cx="380" cy="230" r="5" style="animation-delay:1.0s"/>
+          <circle cx="540" cy="150" r="12"/>
+          <circle class="pulse" cx="540" cy="150" r="5" style="animation-delay:1.2s"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="prose reveal">
+        <p class="label">Chatbot</p>
+        <h2>ChatGPT trả lời bằng cách nào?</h2>
+        <p>Mô hình ngôn ngữ lớn đã đọc một lượng văn bản khổng lồ và học cách <strong>đoán từ tiếp theo</strong>. Khi bạn viết “Thủ đô Việt Nam là…”, nó tính xác suất cho từng từ có thể theo sau và chọn “Hà Nội”.</p>
+        <div class="callout"><p>Một câu trả lời dài chỉ là việc đoán lặp lại từng token, rất nhanh. Vì vậy AI có thể viết trôi chảy nhưng vẫn sai sự thật. Hãy luôn kiểm tra lại thông tin quan trọng.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="prose reveal">
+        <p class="label">Video</p>
+        <h2>Xem ChatGPT “đoán từ” trong 8 phút</h2>
+        <p>Video ngắn của kênh 3Blue1Brown, dùng hình động để cho thấy AI viết ra từng câu như thế nào (tiếng Anh).</p>
+        <div class="video">
+          <video controls preload="metadata" playsinline>
+            <source src="../media/video-llm.mp4" type="video/mp4">
+            Trình duyệt của bạn không hỗ trợ thẻ video.
+          </video>
+        </div>
+        <p class="next-step"><a class="btn" href="ung-dung.html">Chặng tiếp theo: Ứng dụng <span class="arrow">→</span></a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="../index.html">
+          <img src="../media/logo.svg" alt="">
+          <span class="footer-big grad-text">Giải Mã AI</span>
+        </a>
+        <p>Giải thích trí tuệ nhân tạo bằng ngôn ngữ đời thường: AI là gì, đã đi qua những chặng nào và đang vận hành ra sao phía sau màn hình.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Chân trang">
+        <p class="label">Hành trình</p>
+        <ul>
+          <li><a href="../pages/ai-la-gi.html"><b>01</b>AI là gì</a></li>
+          <li><a href="../pages/lich-su.html"><b>02</b>Lịch sử và khái niệm</a></li>
+          <li><a href="../pages/cach-hoat-dong.html"><b>03</b>Cách hoạt động</a></li>
+          <li><a href="../pages/ung-dung.html"><b>04</b>Ứng dụng</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-cta">
+        <p class="label">Đồng hành cùng dự án</p>
+        <p>Bạn muốn xem thêm chủ đề nào? Hãy cho mình biết.</p>
+        <a class="btn" href="../pages/gop-y.html">Gửi góp ý <span class="arrow">→</span></a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Giải Mã AI · Ảnh: <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a>, <a href="https://www.pexels.com/" target="_blank" rel="noopener">Pexels</a></span>
+      <a class="to-top" href="#top" aria-label="Lên đầu trang">↑</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

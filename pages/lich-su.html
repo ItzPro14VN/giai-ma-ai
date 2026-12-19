@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lịch sử và khái niệm — Giải Mã AI</title>
+  <meta name="description" content="Giải Mã AI giải thích trí tuệ nhân tạo bằng ngôn ngữ đời thường: AI là gì, lịch sử, cách hoạt động và ứng dụng.">
+  <link rel="icon" href="../media/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&family=Be+Vietnam+Pro:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+<div class="progress"></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-btn">Menu</label>
+
+    <nav class="nav" aria-label="Điều hướng chính">
+      <ul>
+        <li>
+          <a href="../pages/ai-la-gi.html">
+            <span class="roll"><span>AI là gì</span><span aria-hidden="true">AI là gì</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="../pages/lich-su.html" class="active" aria-current="page">
+            <span class="roll"><span>Lịch sử và khái niệm</span><span aria-hidden="true">Lịch sử và khái niệm</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="../pages/cach-hoat-dong.html">
+            <span class="roll"><span>Cách hoạt động</span><span aria-hidden="true">Cách hoạt động</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="../pages/ung-dung.html">
+            <span class="roll"><span>Ứng dụng</span><span aria-hidden="true">Ứng dụng</span></span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <a class="logo" href="../index.html">
+      <span class="logo-mark"><img src="../media/logo.svg" alt="Logo Giải Mã AI"></span>
+      <span class="logo-text">Giải Mã AI</span>
+    </a>
+
+    <div class="header-cta">
+      <a class="btn btn-primary" href="../pages/gop-y.html">Góp ý <span class="arrow">→</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-banner">
+    <div class="hero-bg">
+      <img class="hero-photo" src="https://images.unsplash.com/photo-1531837763904-5d3cb2632ea3?auto=format&fit=crop&w=2000&h=1200&q=80" alt="Robot hình người màu trắng">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+      <canvas class="bg-canvas" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="wrap banner-inner">
+      <span class="label stage-tag">Chặng 02 / 04</span>
+      <h1>Lịch sử và khái niệm</h1>
+      <p>Bước vào bảo tàng AI: mỗi phòng là một thời kỳ, từ câu hỏi của Turing năm 1950 đến các chatbot hôm nay.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">Dòng thời gian</p>
+        <h2>Sáu phòng trưng bày</h2>
+        <p>Kéo ngang hoặc dùng hai nút mũi tên để đi dọc dòng thời gian. Bấm vào từng thẻ để xem chi tiết.</p>
+      </div>
+    </div>
+    <div class="htl" data-htl>
+      <div class="htl-controls wrap">
+        <button type="button" class="btn" data-htl-prev aria-label="Cuộn sang trái">←</button>
+        <button type="button" class="btn" data-htl-next aria-label="Cuộn sang phải">→</button>
+      </div>
+      <div class="htl-scroll" tabindex="0" aria-label="Dòng thời gian lịch sử AI, cuộn ngang">
+        <ol class="htl-track">
+          <li class="htl-item htl-up">
+            <button type="button" class="htl-card glass spotlight" data-dialog="tl-0" aria-haspopup="dialog">
+              <span class="htl-year grad-text">1950</span>
+              <span class="label">Phòng 01 · Khởi nguyên</span>
+              <h3>Câu hỏi của Alan Turing</h3>
+              <p>Turing hỏi “Máy có thể suy nghĩ không?” và đề xuất Phép thử Turing.</p>
+              <span class="htl-more">Xem chi tiết +</span>
+            </button>
+            <span class="htl-dot" aria-hidden="true"></span>
+          </li>
+          <li class="htl-item htl-down">
+            <button type="button" class="htl-card glass spotlight" data-dialog="tl-1" aria-haspopup="dialog">
+              <span class="htl-year grad-text">1956</span>
+              <span class="label">Phòng 01 · Khởi nguyên</span>
+              <h3>AI có tên gọi</h3>
+              <p>Hội thảo Dartmouth chính thức đặt tên cho lĩnh vực: Artificial Intelligence.</p>
+              <span class="htl-more">Xem chi tiết +</span>
+            </button>
+            <span class="htl-dot" aria-hidden="true"></span>
+          </li>
+          <li class="htl-item htl-up">
+            <button type="button" class="htl-card glass spotlight" data-dialog="tl-2" aria-haspopup="dialog">
+              <span class="htl-year grad-text">1958</span>
+              <span class="label">Phòng 01 · Khởi nguyên</span>
+              <h3>Perceptron</h3>
+              <p>Frank Rosenblatt công bố Perceptron, tổ tiên của mạng nơ-ron ngày nay.</p>
+              <span class="htl-more">Xem chi tiết +</span>
+            </button>
+            <span class="htl-dot" aria-hidden="true"></span>
+          </li>
+          <li class="htl-item htl-down">
+            <button type="button" class="htl-card glass spotlight" data-dialog="tl-3" aria-haspopup="dialog">
+              <span class="htl-year grad-text">1970s</span>
+              <span class="label">Phòng 02 · Mùa đông AI</span>
+              <h3>Kỳ vọng và thất vọng</h3>
+              <p>Kỳ vọng quá cao khiến tiền đầu tư bị cắt giảm. Cảnh này lặp lại cuối thập niên 1980.</p>
+              <span class="htl-more">Xem chi tiết +</span>
+            </button>
+            <span class="htl-dot" aria-hidden="true"></span>
+          </li>
+          <li class="htl-item htl-up">
+            <button type="button" class="htl-card glass spotlight" data-dialog="tl-4" aria-haspopup="dialog">
+              <span class="htl-year grad-text">1997</span>
+              <span class="label">Phòng 03 · Máy thắng người</span>
+              <h3>Deep Blue</h3>
+              <p>Deep Blue của IBM thắng nhà vô địch cờ vua thế giới Garry Kasparov.</p>
+              <span class="htl-more">Xem chi tiết +</span>
+            </button>
+            <span class="htl-dot" aria-hidden="true"></span>
+          </li>
+          <li class="htl-item htl-down">
+            <button type="button" class="htl-card glass spotlight" data-dialog="tl-5" aria-haspopup="dialog">
+              <span class="htl-year grad-text">2012</span>
+              <span class="label">Phòng 04 · Học sâu</span>
+              <h3>AlexNet</h3>
+              <p>AlexNet thắng áp đảo cuộc thi nhận diện ảnh ImageNet, mở ra kỷ nguyên học sâu.</p>
+              <span class="htl-more">Xem chi tiết +</span>
+            </button>
+            <span class="htl-dot" aria-hidden="true"></span>
+          </li>
+          <li class="htl-item htl-up">
+            <button type="button" class="htl-card glass spotlight" data-dialog="tl-6" aria-haspopup="dialog">
+              <span class="htl-year grad-text">2016</span>
+              <span class="label">Phòng 04 · Học sâu</span>
+              <h3>AlphaGo</h3>
+              <p>AlphaGo thắng kì thủ cờ vây Lee Sedol 4 ván trên 5.</p>
+              <span class="htl-more">Xem chi tiết +</span>
+            </button>
+            <span class="htl-dot" aria-hidden="true"></span>
+          </li>
+          <li class="htl-item htl-down">
+            <button type="button" class="htl-card glass spotlight" data-dialog="tl-7" aria-haspopup="dialog">
+              <span class="htl-year grad-text">2017</span>
+              <span class="label">Phòng 05 · Ngôn ngữ</span>
+              <h3>Transformer</h3>
+              <p>Kiến trúc Transformer ra đời, nền móng của các mô hình ngôn ngữ lớn.</p>
+              <span class="htl-more">Xem chi tiết +</span>
+            </button>
+            <span class="htl-dot" aria-hidden="true"></span>
+          </li>
+          <li class="htl-item htl-up">
+            <button type="button" class="htl-card glass spotlight" data-dialog="tl-8" aria-haspopup="dialog">
+              <span class="htl-year grad-text">2022</span>
+              <span class="label">Phòng 05 · Ngôn ngữ</span>
+              <h3>ChatGPT</h3>
+              <p>ChatGPT ra mắt, AI tạo sinh đến tay hàng trăm triệu người.</p>
+              <span class="htl-more">Xem chi tiết +</span>
+            </button>
+            <span class="htl-dot" aria-hidden="true"></span>
+          </li>
+          <li class="htl-item htl-down">
+            <button type="button" class="htl-card glass spotlight" data-dialog="tl-9" aria-haspopup="dialog">
+              <span class="htl-year grad-text">Nay</span>
+              <span class="label">Phòng 06 · Hiện tại</span>
+              <h3>AI đa phương thức và agent</h3>
+              <p>AI đọc chữ, xem ảnh, nghe giọng nói và tự thực hiện nhiều bước công việc.</p>
+              <span class="htl-more">Xem chi tiết +</span>
+            </button>
+            <span class="htl-dot" aria-hidden="true"></span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <dialog class="tl-dialog" id="tl-0" aria-labelledby="tl-0-t">
+    <form method="dialog"><button class="tl-close" aria-label="Đóng">×</button></form>
+    <span class="htl-year grad-text">1950</span>
+    <span class="label">Phòng 01 · Khởi nguyên</span>
+    <h2 id="tl-0-t">Câu hỏi của Alan Turing</h2>
+    <p>Năm 1950, nhà toán học người Anh Alan Turing công bố bài báo “Computing Machinery and Intelligence”. Thay vì tranh cãi “suy nghĩ” nghĩa là gì, ông đề xuất một phép thử thực tế: nếu một người trò chuyện bằng văn bản với máy và với người thật mà không phân biệt được đâu là máy, thì có thể coi máy đó thể hiện trí thông minh.</p>
+    <p>Ông gọi đây là “trò chơi bắt chước”. Về sau nó được biết đến rộng rãi với tên Phép thử Turing.</p>
+    <p class="label facts-title">Điểm chính</p>
+    <ul>
+      <li>Công bố năm 1950 trên tạp chí Mind</li>
+      <li>Biến câu hỏi triết học thành một bài kiểm tra có thể thực hiện</li>
+      <li>Vẫn được nhắc đến khi bàn về chatbot ngày nay</li>
+    </ul>
+    <div class="callout"><p><strong>Vì sao quan trọng:</strong> Đây là lần đầu câu hỏi “máy có thông minh không” được đặt ra một cách nghiêm túc và có thể kiểm chứng.</p></div>
+  </dialog>
+
+  <dialog class="tl-dialog" id="tl-1" aria-labelledby="tl-1-t">
+    <form method="dialog"><button class="tl-close" aria-label="Đóng">×</button></form>
+    <span class="htl-year grad-text">1956</span>
+    <span class="label">Phòng 01 · Khởi nguyên</span>
+    <h2 id="tl-1-t">AI có tên gọi</h2>
+    <p>Mùa hè năm 1956, một nhóm nhà nghiên cứu tụ họp tại Đại học Dartmouth (Mỹ) trong một hội thảo kéo dài nhiều tuần. Người đề xuất là John McCarthy cùng Marvin Minsky, Nathaniel Rochester và Claude Shannon.</p>
+    <p>Trong đề xuất tổ chức hội thảo, McCarthy dùng cụm từ “Artificial Intelligence” (trí tuệ nhân tạo). Từ đó đây trở thành tên chính thức của cả một lĩnh vực nghiên cứu.</p>
+    <p class="label facts-title">Điểm chính</p>
+    <ul>
+      <li>Địa điểm: Đại học Dartmouth, Mỹ</li>
+      <li>Bốn người khởi xướng: McCarthy, Minsky, Rochester, Shannon</li>
+      <li>Thuật ngữ “Artificial Intelligence” xuất hiện từ đây</li>
+    </ul>
+    <div class="callout"><p><strong>Vì sao quan trọng:</strong> Có tên gọi chung giúp các nhà nghiên cứu rải rác khắp nơi nhận ra mình đang làm cùng một việc.</p></div>
+  </dialog>
+
+  <dialog class="tl-dialog" id="tl-2" aria-labelledby="tl-2-t">
+    <form method="dialog"><button class="tl-close" aria-label="Đóng">×</button></form>
+    <span class="htl-year grad-text">1958</span>
+    <span class="label">Phòng 01 · Khởi nguyên</span>
+    <h2 id="tl-2-t">Perceptron</h2>
+    <p>Frank Rosenblatt, nhà tâm lý học làm việc tại Cornell, phát triển Perceptron: một mô hình lấy cảm hứng từ tế bào thần kinh, có thể tự điều chỉnh các “trọng số” để học phân loại hình ảnh đơn giản.</p>
+    <p>Năm 1969, Marvin Minsky và Seymour Papert chỉ ra những giới hạn của Perceptron một lớp, chẳng hạn không giải được bài toán XOR. Nghiên cứu mạng nơ-ron vì thế chững lại nhiều năm trước khi bùng nổ trở lại.</p>
+    <p class="label facts-title">Điểm chính</p>
+    <ul>
+      <li>Ý tưởng cốt lõi: tự chỉnh trọng số dựa trên sai sót</li>
+      <li>Là mầm mống của mạng nơ-ron và học sâu</li>
+      <li>Bị chỉ ra giới hạn vào năm 1969</li>
+    </ul>
+    <div class="callout"><p><strong>Vì sao quan trọng:</strong> Học từ dữ liệu thay vì được lập trình từng bước chính là nền tảng của AI hiện đại.</p></div>
+  </dialog>
+
+  <dialog class="tl-dialog" id="tl-3" aria-labelledby="tl-3-t">
+    <form method="dialog"><button class="tl-close" aria-label="Đóng">×</button></form>
+    <span class="htl-year grad-text">1970s</span>
+    <span class="label">Phòng 02 · Mùa đông AI</span>
+    <h2 id="tl-3-t">Kỳ vọng và thất vọng</h2>
+    <p>Những năm đầu, nhiều người tin máy sẽ sớm ngang tầm con người. Thực tế khó hơn nhiều: máy thiếu sức mạnh tính toán và dữ liệu, còn các bài toán đời thực phức tạp hơn các bài toán mẫu trong phòng thí nghiệm.</p>
+    <p>Báo cáo Lighthill (Anh, 1973) chỉ trích tiến độ của AI, cùng với việc các nhà tài trợ như DARPA (Mỹ) thắt chặt ngân sách khiến nghiên cứu chậm lại. Giai đoạn này được gọi là “mùa đông AI”. Một mùa đông thứ hai đến vào cuối thập niên 1980 khi thị trường hệ chuyên gia sụp đổ.</p>
+    <p class="label facts-title">Điểm chính</p>
+    <ul>
+      <li>Báo cáo Lighthill năm 1973 tại Anh</li>
+      <li>Ít nhất hai đợt “mùa đông AI”</li>
+      <li>Bài học: lời hứa phải đi cùng kết quả</li>
+    </ul>
+    <div class="callout"><p><strong>Vì sao quan trọng:</strong> Chu kỳ “kỳ vọng rồi thất vọng” nhắc ta thận trọng với những lời hứa quá lớn về AI.</p></div>
+  </dialog>
+
+  <dialog class="tl-dialog" id="tl-4" aria-labelledby="tl-4-t">
+    <form method="dialog"><button class="tl-close" aria-label="Đóng">×</button></form>
+    <span class="htl-year grad-text">1997</span>
+    <span class="label">Phòng 03 · Máy thắng người</span>
+    <h2 id="tl-4-t">Deep Blue</h2>
+    <p>Tháng 5 năm 1997, siêu máy tính Deep Blue của IBM thắng Garry Kasparov với tỉ số 3,5 – 2,5 trong trận tái đấu sáu ván. Đây là lần đầu một máy thắng nhà vô địch cờ vua thế giới trong một trận đấu chính thức.</p>
+    <p>Deep Blue không “học” như AI ngày nay. Nó dựa vào sức tính toán khổng lồ để duyệt hàng trăm triệu thế cờ mỗi giây, kết hợp các quy tắc đánh giá thế cờ do con người viết.</p>
+    <p class="label facts-title">Điểm chính</p>
+    <ul>
+      <li>Kết quả: 3,5 – 2,5 nghiêng về Deep Blue</li>
+      <li>Sức mạnh đến từ tính toán, chưa phải học từ dữ liệu</li>
+      <li>Trận tái đấu diễn ra vào tháng 5 năm 1997</li>
+    </ul>
+    <div class="callout"><p><strong>Vì sao quan trọng:</strong> Cột mốc cho thấy máy có thể vượt người ở một lĩnh vực trí tuệ vốn được coi là đỉnh cao.</p></div>
+  </dialog>
+
+  <dialog class="tl-dialog" id="tl-5" aria-labelledby="tl-5-t">
+    <form method="dialog"><button class="tl-close" aria-label="Đóng">×</button></form>
+    <span class="htl-year grad-text">2012</span>
+    <span class="label">Phòng 04 · Học sâu</span>
+    <h2 id="tl-5-t">AlexNet</h2>
+    <p>Alex Krizhevsky, Ilya Sutskever và Geoffrey Hinton xây dựng AlexNet, một mạng nơ-ron tích chập sâu được huấn luyện trên GPU. Tại cuộc thi nhận diện ảnh ImageNet 2012, tỉ lệ lỗi của AlexNet thấp hơn hẳn các phương pháp truyền thống.</p>
+    <p>Thành công này cho thấy ba yếu tố hội tụ: thuật toán học sâu, lượng dữ liệu lớn và sức mạnh của GPU. Từ đó học sâu nhanh chóng thống trị thị giác máy tính, nhận dạng giọng nói và nhiều lĩnh vực khác.</p>
+    <p class="label facts-title">Điểm chính</p>
+    <ul>
+      <li>Do nhóm của Geoffrey Hinton xây dựng</li>
+      <li>Huấn luyện bằng GPU thay vì CPU thông thường</li>
+      <li>Là điểm bùng nổ của học sâu</li>
+    </ul>
+    <div class="callout"><p><strong>Vì sao quan trọng:</strong> Từ năm 2012, ngành AI chuyển từ “thử nghiệm” sang ứng dụng quy mô lớn.</p></div>
+  </dialog>
+
+  <dialog class="tl-dialog" id="tl-6" aria-labelledby="tl-6-t">
+    <form method="dialog"><button class="tl-close" aria-label="Đóng">×</button></form>
+    <span class="htl-year grad-text">2016</span>
+    <span class="label">Phòng 04 · Học sâu</span>
+    <h2 id="tl-6-t">AlphaGo</h2>
+    <p>Tháng 3 năm 2016 tại Seoul, AlphaGo của DeepMind đấu với Lee Sedol, một trong những kì thủ cờ vây hàng đầu thế giới, và thắng 4 – 1. Cờ vây có số thế cờ lớn hơn nhiều so với cờ vua nên từng được xem là rất khó với máy.</p>
+    <p>AlphaGo kết hợp mạng nơ-ron với tìm kiếm và học tăng cường (tự chơi với chính mình). Nước đi số 37 ở ván hai khiến giới chuyên môn bất ngờ vì rất khác lối chơi truyền thống của con người.</p>
+    <p class="label facts-title">Điểm chính</p>
+    <ul>
+      <li>Kết quả chung cuộc: 4 – 1</li>
+      <li>Học từ các ván cờ và tự chơi với chính mình</li>
+      <li>Nước đi 37 ván hai được bàn tán rất nhiều</li>
+    </ul>
+    <div class="callout"><p><strong>Vì sao quan trọng:</strong> AI không chỉ bắt chước con người mà có thể tìm ra cách làm mới.</p></div>
+  </dialog>
+
+  <dialog class="tl-dialog" id="tl-7" aria-labelledby="tl-7-t">
+    <form method="dialog"><button class="tl-close" aria-label="Đóng">×</button></form>
+    <span class="htl-year grad-text">2017</span>
+    <span class="label">Phòng 05 · Ngôn ngữ</span>
+    <h2 id="tl-7-t">Transformer</h2>
+    <p>Tháng 6 năm 2017, các nhà nghiên cứu tại Google công bố bài báo “Attention Is All You Need”, giới thiệu kiến trúc Transformer. Thay vì đọc câu từng từ một, Transformer dùng cơ chế “chú ý” để xem xét mọi từ trong câu cùng lúc và quyết định từ nào liên quan đến từ nào.</p>
+    <p>Cách làm này dễ tính toán song song nên huấn luyện được những mô hình rất lớn. Các mô hình như BERT và dòng GPT đều xây dựng trên Transformer.</p>
+    <p class="label facts-title">Điểm chính</p>
+    <ul>
+      <li>Bài báo: “Attention Is All You Need” (2017)</li>
+      <li>Cơ chế cốt lõi: self-attention</li>
+      <li>Nền tảng của BERT, GPT và nhiều mô hình khác</li>
+    </ul>
+    <div class="callout"><p><strong>Vì sao quan trọng:</strong> Không có Transformer thì sẽ không có các chatbot trò chuyện trôi chảy như bây giờ.</p></div>
+  </dialog>
+
+  <dialog class="tl-dialog" id="tl-8" aria-labelledby="tl-8-t">
+    <form method="dialog"><button class="tl-close" aria-label="Đóng">×</button></form>
+    <span class="htl-year grad-text">2022</span>
+    <span class="label">Phòng 05 · Ngôn ngữ</span>
+    <h2 id="tl-8-t">ChatGPT</h2>
+    <p>Ngày 30 tháng 11 năm 2022, OpenAI ra mắt ChatGPT cho công chúng. Chỉ cần gõ câu hỏi bằng ngôn ngữ thường ngày, ai cũng có thể trò chuyện với AI, nhờ viết bài, giải thích kiến thức hay hỗ trợ lập trình.</p>
+    <p>Theo các ước tính phổ biến, ChatGPT đạt khoảng 100 triệu người dùng chỉ sau hai tháng, thuộc loại ứng dụng tăng trưởng nhanh nhất từng được ghi nhận. Sau đó nhiều công ty khác cũng tung ra chatbot và công cụ tạo ảnh của riêng mình.</p>
+    <p class="label facts-title">Điểm chính</p>
+    <ul>
+      <li>Ra mắt ngày 30/11/2022</li>
+      <li>Giao diện trò chuyện, không cần biết lập trình</li>
+      <li>Mở ra làn sóng AI tạo sinh</li>
+    </ul>
+    <div class="callout"><p><strong>Vì sao quan trọng:</strong> AI chuyển từ công cụ của chuyên gia thành thứ ai cũng dùng được hằng ngày.</p></div>
+  </dialog>
+
+  <dialog class="tl-dialog" id="tl-9" aria-labelledby="tl-9-t">
+    <form method="dialog"><button class="tl-close" aria-label="Đóng">×</button></form>
+    <span class="htl-year grad-text">Nay</span>
+    <span class="label">Phòng 06 · Hiện tại</span>
+    <h2 id="tl-9-t">AI đa phương thức và agent</h2>
+    <p>Các mô hình hiện nay có thể xử lý nhiều loại dữ liệu cùng lúc: văn bản, hình ảnh, âm thanh, đôi khi cả video. Đây gọi là AI đa phương thức.</p>
+    <p>Bên cạnh đó là các “AI agent”: hệ thống không chỉ trả lời mà còn tự lên kế hoạch, dùng công cụ và thực hiện chuỗi nhiều bước để hoàn thành một nhiệm vụ. Cùng với sức mạnh đó là những câu hỏi về độ chính xác, quyền riêng tư và trách nhiệm khi dùng AI.</p>
+    <p class="label facts-title">Điểm chính</p>
+    <ul>
+      <li>Hiểu cùng lúc chữ, ảnh, âm thanh</li>
+      <li>Agent biết lên kế hoạch và dùng công cụ</li>
+      <li>Cần dùng có trách nhiệm và kiểm chứng kết quả</li>
+    </ul>
+    <div class="callout"><p><strong>Vì sao quan trọng:</strong> Hành trình vẫn đang tiếp diễn, và cách chúng ta dùng AI sẽ quyết định chặng tiếp theo.</p></div>
+  </dialog>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">Thẻ thuật ngữ</p>
+        <h2>Từ điển AI bỏ túi</h2>
+        <p>Rê chuột (hoặc chạm trên điện thoại) vào từng thẻ để xem giải thích.</p>
+      </div>
+      <div class="glossary">
+        <div class="flip">
+          <button type="button" aria-label="Lật thẻ Dữ liệu huấn luyện"></button>
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <span class="label">Thuật ngữ</span>
+              <h3>Dữ liệu huấn luyện</h3>
+              <span class="label flip-hint">Rê chuột hoặc chạm để lật ↻</span>
+            </div>
+            <div class="flip-face flip-back">
+              <span class="label">Dữ liệu huấn luyện</span>
+              <p>“Sách giáo khoa” mà AI học theo.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flip">
+          <button type="button" aria-label="Lật thẻ Mô hình"></button>
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <span class="label">Thuật ngữ</span>
+              <h3>Mô hình</h3>
+              <span class="label flip-hint">Rê chuột hoặc chạm để lật ↻</span>
+            </div>
+            <div class="flip-face flip-back">
+              <span class="label">Mô hình</span>
+              <p>“Bộ não” đã học xong, dùng để đưa ra dự đoán.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flip">
+          <button type="button" aria-label="Lật thẻ Tham số"></button>
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <span class="label">Thuật ngữ</span>
+              <h3>Tham số</h3>
+              <span class="label flip-hint">Rê chuột hoặc chạm để lật ↻</span>
+            </div>
+            <div class="flip-face flip-back">
+              <span class="label">Tham số</span>
+              <p>Hàng tỷ “núm vặn” mà AI tự chỉnh khi học.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flip">
+          <button type="button" aria-label="Lật thẻ Token"></button>
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <span class="label">Thuật ngữ</span>
+              <h3>Token</h3>
+              <span class="label flip-hint">Rê chuột hoặc chạm để lật ↻</span>
+            </div>
+            <div class="flip-face flip-back">
+              <span class="label">Token</span>
+              <p>Mẩu chữ nhỏ (một từ hoặc một phần từ) mà mô hình ngôn ngữ đọc và viết.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flip">
+          <button type="button" aria-label="Lật thẻ Prompt"></button>
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <span class="label">Thuật ngữ</span>
+              <h3>Prompt</h3>
+              <span class="label flip-hint">Rê chuột hoặc chạm để lật ↻</span>
+            </div>
+            <div class="flip-face flip-back">
+              <span class="label">Prompt</span>
+              <p>Câu lệnh, câu hỏi bạn gửi cho AI.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flip">
+          <button type="button" aria-label="Lật thẻ Ảo giác"></button>
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <span class="label">Thuật ngữ</span>
+              <h3>Ảo giác</h3>
+              <span class="label flip-hint">Rê chuột hoặc chạm để lật ↻</span>
+            </div>
+            <div class="flip-face flip-back">
+              <span class="label">Ảo giác</span>
+              <p>Khi AI tự tin đưa ra thông tin sai.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flip">
+          <button type="button" aria-label="Lật thẻ Thiên kiến"></button>
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <span class="label">Thuật ngữ</span>
+              <h3>Thiên kiến</h3>
+              <span class="label flip-hint">Rê chuột hoặc chạm để lật ↻</span>
+            </div>
+            <div class="flip-face flip-back">
+              <span class="label">Thiên kiến</span>
+              <p>AI học theo định kiến có sẵn trong dữ liệu.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flip">
+          <button type="button" aria-label="Lật thẻ Suy luận"></button>
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <span class="label">Thuật ngữ</span>
+              <h3>Suy luận</h3>
+              <span class="label flip-hint">Rê chuột hoặc chạm để lật ↻</span>
+            </div>
+            <div class="flip-face flip-back">
+              <span class="label">Suy luận</span>
+              <p>Lúc mô hình đã học xong được dùng để trả lời câu hỏi mới.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="next-step"><a class="btn" href="cach-hoat-dong.html">Chặng tiếp theo: Cách hoạt động <span class="arrow">→</span></a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="../index.html">
+          <img src="../media/logo.svg" alt="">
+          <span class="footer-big grad-text">Giải Mã AI</span>
+        </a>
+        <p>Giải thích trí tuệ nhân tạo bằng ngôn ngữ đời thường: AI là gì, đã đi qua những chặng nào và đang vận hành ra sao phía sau màn hình.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Chân trang">
+        <p class="label">Hành trình</p>
+        <ul>
+          <li><a href="../pages/ai-la-gi.html"><b>01</b>AI là gì</a></li>
+          <li><a href="../pages/lich-su.html"><b>02</b>Lịch sử và khái niệm</a></li>
+          <li><a href="../pages/cach-hoat-dong.html"><b>03</b>Cách hoạt động</a></li>
+          <li><a href="../pages/ung-dung.html"><b>04</b>Ứng dụng</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-cta">
+        <p class="label">Đồng hành cùng dự án</p>
+        <p>Bạn muốn xem thêm chủ đề nào? Hãy cho mình biết.</p>
+        <a class="btn" href="../pages/gop-y.html">Gửi góp ý <span class="arrow">→</span></a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Giải Mã AI · Ảnh: <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a>, <a href="https://www.pexels.com/" target="_blank" rel="noopener">Pexels</a></span>
+      <a class="to-top" href="#top" aria-label="Lên đầu trang">↑</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
