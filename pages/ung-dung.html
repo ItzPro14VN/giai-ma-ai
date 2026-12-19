@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ứng dụng và tương lai — Giải Mã AI</title>
+  <meta name="description" content="Giải Mã AI giải thích trí tuệ nhân tạo bằng ngôn ngữ đời thường: AI là gì, lịch sử, cách hoạt động và ứng dụng.">
+  <link rel="icon" href="../media/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&family=Be+Vietnam+Pro:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+<div class="progress"></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-btn">Menu</label>
+
+    <nav class="nav" aria-label="Điều hướng chính">
+      <ul>
+        <li>
+          <a href="../pages/ai-la-gi.html">
+            <span class="roll"><span>AI là gì</span><span aria-hidden="true">AI là gì</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="../pages/lich-su.html">
+            <span class="roll"><span>Lịch sử và khái niệm</span><span aria-hidden="true">Lịch sử và khái niệm</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="../pages/cach-hoat-dong.html">
+            <span class="roll"><span>Cách hoạt động</span><span aria-hidden="true">Cách hoạt động</span></span>
+          </a>
+        </li>
+        <li>
+          <a href="../pages/ung-dung.html" class="active" aria-current="page">
+            <span class="roll"><span>Ứng dụng</span><span aria-hidden="true">Ứng dụng</span></span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <a class="logo" href="../index.html">
+      <span class="logo-mark"><img src="../media/logo.svg" alt="Logo Giải Mã AI"></span>
+      <span class="logo-text">Giải Mã AI</span>
+    </a>
+
+    <div class="header-cta">
+      <a class="btn btn-primary" href="../pages/gop-y.html">Góp ý <span class="arrow">→</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-banner">
+    <div class="hero-bg">
+      <img class="hero-photo" src="https://images.unsplash.com/photo-1677212004257-103cfa6b59d0?auto=format&fit=crop&w=2000&h=1200&q=80" alt="Khuôn mặt kỹ thuật số phát sáng">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+      <canvas class="bg-canvas" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="wrap banner-inner">
+      <span class="label stage-tag">Chặng 04 / 04</span>
+      <h1>Ứng dụng và tương lai</h1>
+      <p>AI đã có mặt trong điện thoại, bệnh viện và lớp học. Biết nó làm được gì, và cả những gì cần cẩn trọng.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">AI quanh ta</p>
+        <h2>AI đang có mặt ở đâu?</h2>
+        <p>Năm lĩnh vực mà bạn có thể gặp AI ngay hôm nay.</p>
+      </div>
+      <div class="app-grid">
+        <figure class="app-card reveal">
+          <img loading="lazy" src="https://images.pexels.com/photos/7578798/pexels-photo-7578798.jpeg?auto=compress&cs=tinysrgb&w=1000&h=625&fit=crop" alt="Y tế">
+          <figcaption>
+            <h3>Y tế</h3>
+            <p>Đọc ảnh X-quang, hỗ trợ chẩn đoán sớm</p>
+          </figcaption>
+        </figure>
+        <figure class="app-card reveal">
+          <img loading="lazy" src="https://images.pexels.com/photos/5212687/pexels-photo-5212687.jpeg?auto=compress&cs=tinysrgb&w=1000&h=625&fit=crop" alt="Giáo dục">
+          <figcaption>
+            <h3>Giáo dục</h3>
+            <p>Gia sư cá nhân hóa, chấm bài, dịch thuật</p>
+          </figcaption>
+        </figure>
+        <figure class="app-card reveal">
+          <img loading="lazy" src="https://images.pexels.com/photos/35076289/pexels-photo-35076289.jpeg?auto=compress&cs=tinysrgb&w=1000&h=625&fit=crop" alt="Giao thông">
+          <figcaption>
+            <h3>Giao thông</h3>
+            <p>Dẫn đường, dự báo kẹt xe, xe tự lái</p>
+          </figcaption>
+        </figure>
+        <figure class="app-card reveal">
+          <img loading="lazy" src="https://images.pexels.com/photos/6789625/pexels-photo-6789625.jpeg?auto=compress&cs=tinysrgb&w=1000&h=625&fit=crop" alt="Giải trí">
+          <figcaption>
+            <h3>Giải trí</h3>
+            <p>Gợi ý video, nhạc, phim</p>
+          </figcaption>
+        </figure>
+        <figure class="app-card reveal">
+          <img loading="lazy" src="https://images.pexels.com/photos/33501891/pexels-photo-33501891.jpeg?auto=compress&cs=tinysrgb&w=1000&h=625&fit=crop" alt="Sáng tạo">
+          <figcaption>
+            <h3>Sáng tạo</h3>
+            <p>Tạo ảnh, viết nội dung, làm nhạc</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">AI quanh ta</p>
+        <h2>Sáu lĩnh vực tiêu biểu</h2>
+      </div>
+      <div class="table-wrap glass reveal">
+        <table>
+          <thead>
+            <tr>
+              <th>Lĩnh vực</th>
+              <th>AI đang làm gì</th>
+              <th>Ví dụ gần gũi</th>
+            </tr>
+          </thead>
+          <tbody>
+              <tr>
+                <td><strong>Y tế</strong></td>
+                <td>Đọc ảnh X-quang, hỗ trợ chẩn đoán sớm</td>
+                <td>Phát hiện dấu hiệu bệnh trên ảnh chụp</td>
+              </tr>
+              <tr>
+                <td><strong>Giáo dục</strong></td>
+                <td>Gia sư cá nhân hóa, chấm bài, dịch thuật</td>
+                <td>Ứng dụng học ngoại ngữ</td>
+              </tr>
+              <tr>
+                <td><strong>Giao thông</strong></td>
+                <td>Dẫn đường, dự báo kẹt xe, xe tự lái</td>
+                <td>Ứng dụng bản đồ gợi ý tuyến đường</td>
+              </tr>
+              <tr>
+                <td><strong>Giải trí</strong></td>
+                <td>Gợi ý video, nhạc, phim</td>
+                <td>Trang “Dành cho bạn” của mạng xã hội</td>
+              </tr>
+              <tr>
+                <td><strong>Sáng tạo</strong></td>
+                <td>Tạo ảnh, viết nội dung, làm nhạc</td>
+                <td>Chatbot, công cụ tạo ảnh</td>
+              </tr>
+              <tr>
+                <td><strong>Lập trình</strong></td>
+                <td>Gợi ý và viết code</td>
+                <td>Trợ lý lập trình AI</td>
+              </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="content reveal">
+        <p class="label">AI và bạn</p>
+        <h2>Những rủi ro cần biết</h2>
+        <ul>
+          <li><strong>Ảo giác:</strong> AI bịa thông tin nhưng nghe rất thuyết phục.</li>
+          <li><strong>Thiên kiến:</strong> AI lặp lại định kiến trong dữ liệu.</li>
+          <li><strong>Deepfake và lừa đảo:</strong> video, giọng nói giả mạo ngày càng giống thật.</li>
+          <li><strong>Quyền riêng tư:</strong> dữ liệu bạn nhập có thể được lưu lại.</li>
+          <li><strong>Việc làm:</strong> nhiều công việc thay đổi, kỹ năng mới xuất hiện.</li>
+        </ul>
+      </div>
+      <div class="content reveal">
+        <p class="label">Dùng AI có trách nhiệm</p>
+        <h2>5 nguyên tắc</h2>
+        <ol>
+          <li>Luôn kiểm tra lại thông tin quan trọng.</li>
+          <li>Không nhập mật khẩu, số tài khoản, thông tin riêng tư.</li>
+          <li>Dùng AI để học nhanh hơn, không để thay việc học.</li>
+          <li>Ghi rõ khi nội dung có AI hỗ trợ.</li>
+          <li>Cảnh giác với video, giọng nói giả mạo người quen.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="prose reveal">
+        <p class="label">Kết thúc hành trình</p>
+        <h2>Bạn đã đi hết bốn chặng</h2>
+        <p>Còn điều gì bạn muốn tìm hiểu thêm về AI? Hãy để lại góp ý để website có thêm chặng mới.</p>
+        <a class="btn btn-primary" href="gop-y.html">Gửi góp ý</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="../index.html">
+          <img src="../media/logo.svg" alt="">
+          <span class="footer-big grad-text">Giải Mã AI</span>
+        </a>
+        <p>Giải thích trí tuệ nhân tạo bằng ngôn ngữ đời thường: AI là gì, đã đi qua những chặng nào và đang vận hành ra sao phía sau màn hình.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Chân trang">
+        <p class="label">Hành trình</p>
+        <ul>
+          <li><a href="../pages/ai-la-gi.html"><b>01</b>AI là gì</a></li>
+          <li><a href="../pages/lich-su.html"><b>02</b>Lịch sử và khái niệm</a></li>
+          <li><a href="../pages/cach-hoat-dong.html"><b>03</b>Cách hoạt động</a></li>
+          <li><a href="../pages/ung-dung.html"><b>04</b>Ứng dụng</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-cta">
+        <p class="label">Đồng hành cùng dự án</p>
+        <p>Bạn muốn xem thêm chủ đề nào? Hãy cho mình biết.</p>
+        <a class="btn" href="../pages/gop-y.html">Gửi góp ý <span class="arrow">→</span></a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Giải Mã AI · Ảnh: <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a>, <a href="https://www.pexels.com/" target="_blank" rel="noopener">Pexels</a></span>
+      <a class="to-top" href="#top" aria-label="Lên đầu trang">↑</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
