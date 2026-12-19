@@ -42,4 +42,4 @@ HTML, CSS và JavaScript thuần. Font: Lexend, Be Vietnam Pro, JetBrains Mono (
 
 Ảnh từ [Unsplash](https://unsplash.com/) và [Pexels](https://www.pexels.com/). Video do kênh 3Blue1Brown thực hiện, bản quyền thuộc về tác giả.
 
-© 2026 ItzPro14VN | Phạm Đăng Khôi 12TN7
+© 2026 ItzPro14VN
