@@ -1498,6 +1498,7 @@ body:has(dialog[open]) {
 .app-card img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
 }
