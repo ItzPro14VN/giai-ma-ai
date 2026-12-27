@@ -422,6 +422,7 @@ p {
   border-radius: var(--pill);
   color: var(--muted);
   font-size: 0.92rem;
+  white-space: nowrap;
   overflow: hidden;
   isolation: isolate;
   transition: color 0.3s;
