@@ -1,3 +1,99 @@
+@font-face {
+  font-family: 'Lexend';
+  font-weight: 500 700;
+  font-display: swap;
+  src: url('../fonts/lexend-vietnamese.woff2') format('woff2');
+  unicode-range:
+    U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301,
+    U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-weight: 400 500;
+  font-display: swap;
+  src: url('../fonts/jetbrains-mono-vietnamese.woff2') format('woff2');
+  unicode-range:
+    U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301,
+    U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/be-vietnam-pro-vietnamese-400.woff2') format('woff2');
+  unicode-range:
+    U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301,
+    U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/be-vietnam-pro-vietnamese-500.woff2') format('woff2');
+  unicode-range:
+    U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301,
+    U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-weight: 600;
+  font-display: swap;
+  src: url('../fonts/be-vietnam-pro-vietnamese-600.woff2') format('woff2');
+  unicode-range:
+    U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301,
+    U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Lexend';
+  font-weight: 500 700;
+  font-display: swap;
+  src: url('../fonts/lexend-latin.woff2') format('woff2');
+  unicode-range:
+    U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304,
+    U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2033,
+    U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-weight: 400 500;
+  font-display: swap;
+  src: url('../fonts/jetbrains-mono-latin.woff2') format('woff2');
+  unicode-range:
+    U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304,
+    U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033,
+    U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/be-vietnam-pro-latin-400.woff2') format('woff2');
+  unicode-range:
+    U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309,
+    U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC,
+    U+2122, U+2212, U+2215;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/be-vietnam-pro-latin-500.woff2') format('woff2');
+  unicode-range:
+    U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309,
+    U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC,
+    U+2122, U+2212, U+2215;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-weight: 600;
+  font-display: swap;
+  src: url('../fonts/be-vietnam-pro-latin-600.woff2') format('woff2');
+  unicode-range:
+    U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309,
+    U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC,
+    U+2122, U+2212, U+2215;
+}
+
 :root {
   --bg: #05060a;
   --surface: #0b0d15;
@@ -216,9 +312,8 @@ p {
   z-index: 1;
   width: 28px;
   height: 28px;
-  animation:
-    logo-float 4s ease-in-out infinite,
-    logo-glow 3s ease-in-out infinite;
+  filter: drop-shadow(0 0 5px rgba(110, 150, 255, 0.6));
+  animation: logo-float 4s ease-in-out infinite;
 }
 .logo-mark::before {
   content: '';
@@ -262,9 +357,7 @@ p {
   animation: logo-shine 5s ease-in-out infinite;
 }
 .logo:hover .logo-mark img {
-  animation:
-    logo-pop 0.6s ease,
-    logo-glow 3s ease-in-out infinite;
+  animation: logo-pop 0.6s ease;
 }
 @keyframes logo-spin {
   to {
@@ -278,15 +371,6 @@ p {
   }
   50% {
     transform: translateY(-1.5px);
-  }
-}
-@keyframes logo-glow {
-  0%,
-  100% {
-    filter: drop-shadow(0 0 2px rgba(90, 209, 255, 0.35));
-  }
-  50% {
-    filter: drop-shadow(0 0 9px rgba(139, 92, 255, 0.9));
   }
 }
 @keyframes logo-ping {
@@ -448,8 +532,9 @@ p {
   height: 100%;
   object-fit: cover;
   object-position: center;
+  background: linear-gradient(120deg, #0b1530, #0a0c18 60%, #1a1038);
   transform: scale(1.06);
-  animation: zoom-out 2.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  animation: zoom-out 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
 }
 @keyframes zoom-out {
   to {
@@ -481,24 +566,22 @@ p {
   width: 46vmax;
   height: 46vmax;
   border-radius: 50%;
-  filter: blur(90px);
   opacity: 0.35;
-  mix-blend-mode: screen;
   animation: drift 24s ease-in-out infinite alternate;
 }
 .aurora span:nth-child(1) {
-  background: var(--blue);
+  background: radial-gradient(closest-side, var(--blue), transparent);
   top: -18vmax;
   left: -10vmax;
 }
 .aurora span:nth-child(2) {
-  background: var(--violet);
+  background: radial-gradient(closest-side, var(--violet), transparent);
   bottom: -22vmax;
   right: -12vmax;
   animation-delay: -8s;
 }
 .aurora span:nth-child(3) {
-  background: var(--cyan);
+  background: radial-gradient(closest-side, var(--cyan), transparent);
   top: 30%;
   left: 45%;
   width: 26vmax;
@@ -555,9 +638,7 @@ p {
   padding: 8px 16px;
   border-radius: var(--pill);
   border: 1px solid var(--glass-border);
-  background: var(--glass);
-  backdrop-filter: var(--blur);
-  -webkit-backdrop-filter: var(--blur);
+  background: rgba(20, 26, 48, 0.6);
   margin-bottom: 26px;
   font-size: 0.8rem;
   letter-spacing: 0.1em;
@@ -573,20 +654,18 @@ p {
   display: inline-block;
   opacity: 0;
   transform: translateY(40px);
-  filter: blur(12px);
-  animation: rise 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  animation: rise 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
 }
 .hero-title .word:nth-child(2) {
-  animation-delay: 0.15s;
+  animation-delay: 0.08s;
 }
 .hero-title .word:nth-child(3) {
-  animation-delay: 0.3s;
+  animation-delay: 0.16s;
 }
 @keyframes rise {
   to {
     opacity: 1;
     transform: none;
-    filter: none;
   }
 }
 .hero-lead {
@@ -594,7 +673,7 @@ p {
   max-width: 580px;
   margin: 0;
   opacity: 0;
-  animation: rise 1s 0.5s forwards;
+  animation: rise 0.6s 0.15s forwards;
 }
 .hero-actions {
   display: flex;
@@ -602,7 +681,7 @@ p {
   gap: 12px;
   margin-top: 32px;
   opacity: 0;
-  animation: rise 1s 0.7s forwards;
+  animation: rise 0.6s 0.2s forwards;
 }
 .hero-intro .btn {
   padding: 16px 30px;
@@ -615,7 +694,7 @@ p {
   display: flex;
   flex-direction: column;
   opacity: 0;
-  animation: rise 1s 0.6s forwards;
+  animation: rise 0.6s 0.2s forwards;
 }
 .hero-stats .stat {
   padding: 24px 0;
@@ -862,17 +941,14 @@ tbody tr:hover {
 
 .reveal {
   opacity: 0;
-  transform: translateY(46px);
-  filter: blur(8px);
+  transform: translateY(24px);
   transition:
-    opacity 0.9s ease,
-    transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1),
-    filter 0.9s ease;
+    opacity 0.5s ease,
+    transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 .reveal.is-visible {
   opacity: 1;
   transform: none;
-  filter: none;
 }
 
 .rings {
