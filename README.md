@@ -22,7 +22,7 @@ Website giới thiệu trí tuệ nhân tạo cho mọi người: AI là gì, đ
 
 ## Chạy thử
 
-Mở file `index.html` bằng trình duyệt là xem được. Cần internet để tải font và ảnh.
+Mở file `index.html` bằng trình duyệt là xem được. Không cần internet, ảnh và font đã nằm sẵn trong thư mục.
 
 ## Cấu trúc
 
@@ -31,7 +31,8 @@ index.html
 pages/   các trang con
 css/     style.css
 js/      main.js
-media/   logo, video
+fonts/   font chữ
+media/   logo, ảnh, video
 ```
 
 ## Công nghệ
